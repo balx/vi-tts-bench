@@ -1,0 +1,1396 @@
+{
+ "wer_95": [
+  0.0282,
+  0.0463
+ ],
+ "model": "vieneu-v3-turbo",
+ "takes": 3,
+ "sentences": 60,
+ "words": 1396,
+ "wer": 0.037,
+ "wer_toneless": 0.0318,
+ "first_word_miss": 0.0389,
+ "wer_best_of_takes": 0.0208,
+ "sentences_detail": {
+  "s01": [
+   {
+    "take": "take1",
+    "asr": "Chủ nghĩa lãng mạn có một yếu tố lớn về quyết định văn hóa, được rút ra từ những tác giả như Goethe, Fichte và Schleier.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Chủ nghĩa lãng mạn có một yếu tố lớn về quyết định văn hóa được rút ra từ những tác giả như Gott, Fick và Schleier.",
+    "err": 3,
+    "err_toneless": 3,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Chủ nghĩa lãng mạn có một yếu tố lớn về quyết định văn hóa, được rút ra từ những tác giả như Goldfish và Schlegel.",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": true
+   }
+  ],
+  "s02": [
+   {
+    "take": "take1",
+    "asr": "Ông ấy đã không đưa ra con số cắt giảm, mà nói rằng việc đó sẽ được thực hiện dựa vào kết quả của nền kinh tế Trung Quốc.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Ông ấy đã không đưa ra con số cắt giảm mà nói rằng việc đó sẽ được thực hiện dựa vào kết quả của nền kinh tế Trung Quốc.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Ông ấy đã không đưa ra con số cắt giảm, mà nói rằng việc đó sẽ được thực hiện dựa vào kết quả của nền kinh tế Trung Quốc.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s03": [
+   {
+    "take": "take1",
+    "asr": "Mọi danh từ kế bên từ sai dành cho bạn luôn bắt đầu bằng một chữ viết hoa ngay cả khi ở giữa câu.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Mọi danh từ kế bên từ sai dành cho bạn luôn bắt đầu bằng một chữ viết hoa ngay cả khi ở giữa câu",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Mọi danh từ kế bên từ sai dành cho bạn luôn bắt đầu bằng một chữ viết hoa, ngay cả khi ở giữa câu",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   }
+  ],
+  "s04": [
+   {
+    "take": "take1",
+    "asr": "Cũng như tất cả mọi công viên quốc gia của Nam Phi, hoạt động bảo tồn diễn ra hàng ngày và phải mua vé vào cửa công viên.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Cũng như tất cả mọi công viên quốc gia của Nam Phi, hoạt động bảo tồn diễn ra hàng ngày và phải mua vé vào cửa công viên.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Cũng như tất cả mọi công viên quốc gia của Nam Phi, hoạt động bảo tồn diễn ra hàng ngày và phải mua vé vào cửa công viên.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s05": [
+   {
+    "take": "take1",
+    "asr": "Aerosmith đã hủy các buổi trình diễn còn lại trong chuyến lưu diễn của họ.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Aerosmith đã hủy các buổi trình diễn còn lại trong chuyến lưu diễn của họ.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Aerosmith đã hủy các buổi trình diễn còn lại trong chuyến lưu diễn của họ.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s06": [
+   {
+    "take": "take1",
+    "asr": "Sự phân tích và tái kết hợp diễn ra qua lại giữa hai nhóm qua mỗi thế hệ.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Sự phân tách và tái kết hợp diễn ra qua lại giữa hai nhóm qua mỗi thế hệ.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Sự phân tách và tái kết hợp diễn ra qua lại giữa hai nhóm qua mỗi thế hệ.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s07": [
+   {
+    "take": "take1",
+    "asr": "Martelly đã tuyên thệ trong hội đồng bầu cử lâm thời Provisional Electoral Council, CEFE, mới gồm 9 thành viên vào ngày hôm qua.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "McAuley đã tuyên thệ trong Hội đồng Bầu cử Lâm thời Provisional Electoral Council CFP mới gồm 9 thành viên vào ngày hôm qua.",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": false
+   },
+   {
+    "take": "take3",
+    "asr": "Matali đã tuyên thệ trong Hội đồng Bầu cử Lâm thời Provisional Electoral Council, CEFE, mới gồm 9 thành viên vào ngày hôm qua.",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": false
+   }
+  ],
+  "s08": [
+   {
+    "take": "take1",
+    "asr": "Sư tử là loại mèo có tính xã hội nhất, chúng sống theo những nhóm lớn gọi là bầy.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Sư tử là loại mèo có tính xã hội nhất Chúng sống theo những nhóm lớn gọi là bầy",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Sư tử là loại mèo, có tính xã hội nhất. Chúng sống theo những nhóm lớn gọi là bầy.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s09": [
+   {
+    "take": "take1",
+    "asr": "Nó cũng tấn công mọi thứ trong nước, ngay cả khủng long khổng lồ như tê. Rex cũng không phải là đối thủ với nó.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Nó cũng tấn công mọi thứ trong nước, ngay cả khủng long khổng lồ như tê. Rick cũng không phải là đối thủ với nó.",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Nó cũng tấn công mọi thứ trong nước, ngay cả khủng long khổng lồ như tê. Rex cũng không phải là đối thủ với nó.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   }
+  ],
+  "s10": [
+   {
+    "take": "take1",
+    "asr": "Nằm trên đỉnh của một trong những ngọn núi ở phía bắc Mecca, hang động này hoàn toàn tách biệt với phần còn lại của thế giới.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Nằm trên đỉnh của một trong những ngọn núi ở phía bắc Mecca, hang động này hoàn toàn tách biệt với phần còn lại của thế giới.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Nằm trên đỉnh của một trong những ngọn núi ở phía bắc Mecca, hang động này hoàn toàn tách biệt với phần còn lại của thế giới.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s11": [
+   {
+    "take": "take1",
+    "asr": "Thực vật tạo ra thức ăn của chúng từ mặt trời bằng cách quan hợp Chúng cũng mang lại bóng râm",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Thực vật tạo ra thức ăn của chúng từ mặt trời bằng cách quan hợp Chúng cũng mang lại bóng răm",
+    "err": 2,
+    "err_toneless": 1,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Thực vật tạo ra thức ăn của chúng từ mặt trời bằng cách quan hợp Chúng cũng mang lại bóng râm",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   }
+  ],
+  "s12": [
+   {
+    "take": "take1",
+    "asr": "Phát hiện này cũng mang đến một cái nhìn sâu sắc cho sự tiến hóa đối với lông vũ của các loài chim.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Phát hiện này cũng mang đến một cái nhìn sâu sắc cho sự tiến hóa đối với lông vũ của các loài chim.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Phát hiện này cũng mang đến một cái nhìn sâu sắc cho sự tiến hóa đối với lông vũ của các loài chim.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s13": [
+   {
+    "take": "take1",
+    "asr": "Có thể có nhiều lưu vực ảnh hưởng trên sườn kế cận bởi vì tầng vỏ mỏng hơn, dung nham dễ trồi lên khỏi bề mặt hơn",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Có thể có nhiều lưu vực ảnh hưởng trên xương kế cận bởi vì tầng vỏ mỏng hơn, dung nham dễ trồi lên khỏi bề mặt hơn.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Có thể có nhiều lưu vực ảnh hưởng trên sườn kế cận bởi vì tầng vỏ mỏng hơn, dung nham dễ trồi lên khỏi bề mặt hơn",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s14": [
+   {
+    "take": "take1",
+    "asr": "Thương long là loài ăn thịt đỉnh cao trong thời kỳ tồn tại của nó, vì thế nó không sợ gì cả ngoại trừ những con thương long khác.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Thương lông là loài ăn thịt đỉnh cao trong thời kỳ tồn tại của nó, vì thế nó không sợ gì cả, ngoại trừ những con thương lông khác.",
+    "err": 2,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Thương lông là loài ăn thịt đỉnh cao trong thời kỳ tồn tại của nó, vì thế nó không sợ gì cả, ngoại trừ những con thương lông khác.",
+    "err": 2,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s15": [
+   {
+    "take": "take1",
+    "asr": "Tương tự như mặt trăng tác động lực hấp dẫn lên trái đất và gây ra thủy chiều Giải ngân hà cũng tác động lực lên thiên hà nhân mã",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Tương tự như mặt trăng tác động lực hấp dẫn lên trái đất và gây ra thủy triều, giải ngân hà cũng tác động lực lên thiên hà nhân mã.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Tương tự như mặt trăng tác động lực hấp dẫn lên trái đất và gây ra thủy chiều, giải ngân hà cũng tác động lực lên thiên hà nhân mã",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": true
+   }
+  ],
+  "s16": [
+   {
+    "take": "take1",
+    "asr": "Số người có mặt quá lớn nên việc mọi người tới được nơi tổ chức lễ tang tại quảng trường Thánh Peter là không thể",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Số người có mặt quá lớn nên việc mọi người tới được nơi tổ chức lễ tang tại quảng trường Thánh Peter là không thể.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Số người có mặt quá lớn nên việc mọi người tới được nơi tổ chức lễ tang tại quảng trường Thánh Peter là không thể.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s17": [
+   {
+    "take": "take1",
+    "asr": "Một số nguyên tử có hạt nhân không ổn định, đồng nghĩa với việc chúng có khuyên hướng vỡ ra với ít hoặc không ảnh hưởng.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Một số nguyên tử có hạt nhân không ổn định, đồng nghĩa với việc chúng có khuyên hướng bở ra với ít hoặc không ảnh hưởng.",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Một số nguyên tử có hạt nhân không ổn định đồng nghĩa với việc chúng có huynh hướng vỡ ra với ít hoặc không ảnh hưởng.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   }
+  ],
+  "s18": [
+   {
+    "take": "take1",
+    "asr": "Đừng phá hoại cảnh quan bằng cách viết vẽ, khắc tranh phun sơn lên tường.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Đừng phá hoại cạnh quan bằng cách quyết vẽ, khắc tranh phun sơn lên tường.",
+    "err": 2,
+    "err_toneless": 1,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Đừng phá hoại cảnh quan bằng cách viết vẽ khắc tranh phun sơn lên tường.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s19": [
+   {
+    "take": "take1",
+    "asr": "Trầm tích này là cần thiết để tạo ra các bãi cát và bãi biển, đóng vai trò như môi trường sống của loài hoang dã.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Rầm tích này là cần thiết để tạo ra các bãi cát và bãi biển, đóng vai trò như môi trường sống của loài hoang dã.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": false
+   },
+   {
+    "take": "take3",
+    "asr": "Trầm tích này là cần thiết để tạo ra các bãi cát và bãi biển, đóng vai trò như môi trường sống của loài hoang dã.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s20": [
+   {
+    "take": "take1",
+    "asr": "Mạng Internet kết hợp những yếu tố của cả giao tiếp cộng đồng và giao tiếp cá nhân.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Mạng Internet kết hợp những yếu tố của cả giao tiếp cộng đồng và giao tiếp cá nhân.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Mạng, Internet kết hợp những yếu tố của cả giao tiếp cộng đồng và giao tiếp cá nhân",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s21": [
+   {
+    "take": "take1",
+    "asr": "Bom phân hoạch hoạt động dựa trên nguyên tắc dùng năng lượng để kết hợp nhân nguyên tử với nhiều proton và neutron.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Bom phân hạch hoạt động dựa trên nguyên tắc, dùng năng lượng để kết hợp nhân nguyên tử với nhiều proton và neutron.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Bom phân hạch hoạt động dựa trên nguyên tắc dùng năng lượng để kết hợp nhân nguyên tử với nhiều proton và neutron.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s22": [
+   {
+    "take": "take1",
+    "asr": "Tuy nhiên, về khía cạnh này thì khu vực Shannon vận hành gần như một quốc gia duy nhất.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Tuy nhiên, về khía cạnh này thì khu vực Schengen vận hành gần như một quốc gia duy nhất.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Tuy nhiên, về khía cạnh này thì khu vực sẽ ngân vận hành gần như một quốc gia duy nhất",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": true
+   }
+  ],
+  "s23": [
+   {
+    "take": "take1",
+    "asr": "Người ta có thể không lường trước được rằng sự kiên nhẫn và thấu hiểu cũng rất cần thiết cho việc hồi hương",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Người ta có thể không lường trước được rằng sự kiên nhẫn và thấu hiểu cũng rất cần thiết cho việc hồi hương",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Người ta có thể không lường trước được rằng sự kiên nhẫn và thấu hiểu cũng rất cần thiết cho việc hồi hương",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s24": [
+   {
+    "take": "take1",
+    "asr": "mối tương quan giữa bệnh lý não và cung cắt ứng sự hỗ trợ cho các nhà khoa học trong quá trình nghiên cứu của họ.",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Mối tương quan giữa bệnh lý não và cung cách ứng xử hỗ trợ cho các nhà khoa học trong quá trình nghiên cứu của họ.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "mối tương quan giữa bệnh lý não và cung cách ứng sự hỗ trợ cho các nhà khoa học trong quá trình nghiên cứu của họ.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   }
+  ],
+  "s25": [
+   {
+    "take": "take1",
+    "asr": "Đảng cầm quyền, Tổ chức Nhân dân Tây Nam Phi SVKTAVO cũng giữ được thế đa số trong các cuộc bầu cử nghị viện.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Đảng tầm quyền, Tổ chức Nhân dân Tây Nam Phi, FWACO cũng giữ được thế đa số trong các cuộc bầu cử nghị viện.",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Đảng Cầm Quyền, Tổ chức Nhân dân Tây Nam Phi, SVKAPO cũng giữ được thế đa số trong các cuộc bầu cử nghị viện.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   }
+  ],
+  "s26": [
+   {
+    "take": "take1",
+    "asr": "Các chỉ trích tự do của nỗ lực tái thiết tập trung vào việc trao các hợp đồng tái thiết cho những người có thông tin nội bộ của Washington",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Các chỉ trích tự do của nỗ lực tái thiết tập trung vào việc trao các hợp đồng tái thiết cho những người có thông tin nội bộ của Washington.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Các chỉ trích tự do của nỗ lực tái thiết tập trung vào việc trao các hợp đồng tái thiết cho những người có thông tin nội bộ của Washington.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s27": [
+   {
+    "take": "take1",
+    "asr": "Ông được Phó Thủ tướng Singapore Wang Kansan tiếp đón và thảo luận về các vấn đề thương mại và khủng bố với Thủ tướng Singapore Lý Hiển Long.",
+    "err": 3,
+    "err_toneless": 3,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Ông được Phó Thủ tướng Singapore One, Kansan tiếp đón và thảo luận về các vấn đề thương mại và khủng bố với Thủ tướng Singapore Lý Hiển Long.",
+    "err": 3,
+    "err_toneless": 3,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Ông được Phó Thủ tướng Singapore Wang Kansan tiếp đón và thảo luận về các vấn đề thương mại và khủng bố với Thủ tướng Singapore Lý Hiển Long.",
+    "err": 3,
+    "err_toneless": 3,
+    "first_ok": true
+   }
+  ],
+  "s28": [
+   {
+    "take": "take1",
+    "asr": "Nếu bạn đã xem bộ phim kho báu quốc gia, bạn có thể nghĩ bản đồ kho báu được viết trên mặt sau của bản tuyên ngôn độc lập.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Nếu bạn đã xem bộ phim kho báu quốc gia, bạn có thể nghĩ bản đồ kho báu được viết trên mặt sau của bản tuyên ngôn độc lập.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Nếu bạn đã xem bộ phim kho báu Quốc gia bạn, có thể nghĩ bản đồ kho báu được viết trên mặt sau của bản tuyên ngôn độc lập.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s29": [
+   {
+    "take": "take1",
+    "asr": "Dòng pháy là dòng nước chảy ngược lại từ những con sóng sô vào bãi biển, thông thường là ở dải đá ngầm hay nơi tương tự.",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Dòng xoáy là dòng nước chảy ngược lại từ những con sóng sô vào bãi biển, thông thường là ở dải đá ngầm hay nơi tương tự.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Dòng xoáy là dòng nước chảy ngược lại từ những con sóng sô vào bãi điển, thông thường là ở dải đá nằm hay nơi tương tự.",
+    "err": 3,
+    "err_toneless": 3,
+    "first_ok": true
+   }
+  ],
+  "s30": [
+   {
+    "take": "take1",
+    "asr": "Giancarlo Fisica mất kiểm soát chiếc xe của mình và kết thúc cuộc đua rất sớm sau khi bắt đầu.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Giancarlo Fisichella mất kiểm soát chiếc xe của mình Và kết thúc cuộc đua rất sớm sau khi bắt đầu",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Giancarlo Fisichella mất kiểm soát chiếc xe của mình và kết thúc cuộc đua rất sớm sau khi bắt đầu",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s31": [
+   {
+    "take": "take1",
+    "asr": "Văn phòng của Thống đốc cho biết 19 người trong số những người bị thương là sĩ quan cảnh sát.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Văn phòng của thống đốc cho biết 19 người trong số những người bị thương là sĩ quan cảnh sát",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Văn phòng của thống đốc cho biết 19 người trong số những người bị thương là sĩ quan cảnh sát",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s32": [
+   {
+    "take": "take1",
+    "asr": "Đầu tiên, hầu hết người cửi ngựa mang ủng có gót cao và đế chơn khá hẹp.",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Đầu tiên, hầu hết người cửi ngựa mang ống có gót cao và đế trơn, khá hẹp.",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Đầu tiên, hầu hết người cưỡi ngựa mang ủng có gót cao và đế chơn khá hẹp",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   }
+  ],
+  "s33": [
+   {
+    "take": "take1",
+    "asr": "Cây cối tạo ra khí oxy mà con người hít thở và chúng tiếp nhận khí các banai con người thải ra, đó là việc thở ra",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Cây cối tạo ra khí oxy mà con người hít thở và chúng tiếp nhận khí carbon ai con người thải ra, đó là việc thở ra",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Cây cối tạo ra khí oxy mà con người hít thở Và chúng tiếp nhận khí cách bên ai con người thải ra Đó là việc thở ra",
+    "err": 3,
+    "err_toneless": 3,
+    "first_ok": true
+   }
+  ],
+  "s34": [
+   {
+    "take": "take1",
+    "asr": "Người ta chỉ có thể tự hỏi rồi đây, bàn phím sẽ có số phận như thế nào khi một thứ gì đó mới hơn xuất hiện?",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Người ta chỉ có thể tự hỏi, rồi đây bàn phím sẽ có số phận như thế nào khi một thứ gì đó mới hơn xuất hiện.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Người ta chỉ có thể tự hỏi rồi đây bàn phím sẽ có số phận như thế nào khi một thứ gì đó mới hơn xuất hiện.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s35": [
+   {
+    "take": "take1",
+    "asr": "Vì vậy, ngay từ những ngày mới ra đời, Búc Chì đã trở thành người bạn tốt của nhiều người.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Vì vậy, ngay từ những ngày mới ra đời, Ucchi đã trở thành người bạn tốt của nhiều người.",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Vì vậy, ngay từ những ngày mới ra đời, Búc Chì đã trở thành người bạn tốt của nhiều người.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   }
+  ],
+  "s36": [
+   {
+    "take": "take1",
+    "asr": "Cụ thể, người ta cho rằng một người có thể phát hiện ai đó đang nói dối bằng việc giải nghĩa chính xác từng biểu hiện rất nhỏ.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Cụ thể, người ta cho rằng một người có thể phát hiện ai đó đang nói dối bằng việc giải nghĩa chính xác từng biểu hiện rất nhỏ.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Cụ thể, người ta cho rằng một người có thể phát hiện ai đó đang nói dối bằng việc giải nghĩa chính xác từng biểu hiện rất nhỏ.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s37": [
+   {
+    "take": "take1",
+    "asr": "Văn hóa và bộ lạc cổ xưa đã bắt đầu giữ những con vật này để dễ lấy sữa, tóc, thịt và da",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Văn hóa và bộ lạc cổ xưa đã bắt đầu giữ những con vật này để dễ lấy sữa, tóc, thịt và da",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Văn hóa và bộ lạc cổ xưa đã bắt đầu giữ những con vật này để dễ lấy sữa, tóc, thịt và da",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s38": [
+   {
+    "take": "take1",
+    "asr": "Cà ri là món ăn làm từ thảo mộc và gia vị cùng với thịt hoặc rau cũ.",
+    "err": 1,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Cà ri là món ăn làm từ thảo mộc và gia vị cùng với thịt hoặc rau củ.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Cà ri là món ăn làm từ thảo mộc và gia vị cùng với thịt hoặc rau củ",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s39": [
+   {
+    "take": "take1",
+    "asr": "Khu vực này tiếp giáp với Sahai về phía Bắc và giáp Đại Tây Dương về phía Nam và phía Tây.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Khu vực này tiếp giáp với Sahai về phía Bắc và giáp Đại Tây Dương về phía Nam và phía Tây.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Khu vực này tiếp giáp với Sahai về phía Bắc và giáp đại Tây Dương về phía Nam và phía Tây.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   }
+  ],
+  "s40": [
+   {
+    "take": "take1",
+    "asr": "Thủ đô của Monopha là Chisindu. Ngôn ngữ địa phương là tiếng Romania, nhưng tiếng Nga cũng được sử dụng rộng rãi.",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Thủ đô của Moldova là Chisindu, ngôn ngữ địa phương là tiếng Romania, nhưng tiếng Nga cũng được sử dụng rộng rãi.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Thủ đô của Moldova là Chisindo. Ngôn ngữ địa phương là tiếng Romania nhưng tiếng Nga cũng được sử dụng rộng rãi.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   }
+  ],
+  "s41": [
+   {
+    "take": "take1",
+    "asr": "Sau khi chiến sự nổ ra, nước Anh đã triển khai phong tỏa ngay Hải quân Đức.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Sau khi chiến sự nổ ra, nước Anh đã triển khai phong tỏa ngay Hải quân Đức.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Sau khi chiến sự nổ ra, nước Anh đã triển thai phong tỏa ngay Hải quân Đức.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   }
+  ],
+  "s42": [
+   {
+    "take": "take1",
+    "asr": "Đội nhóm làm việc từ xa phải đáp ứng tiêu chuẩn chất lượng như đội nhóm truyền thống, nhưng vẫn có những khác biệt nhỏ.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Đội nhóm làm việc từ xa phải đáp ứng ti chuẩn chất lượng như đội nhóm truyền thống, nhưng vẫn có những khác biệt nhỏ.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Đội nhóm làm việc từ xa phải đáp ứng tiêu chuẩn chất lượng như đội nhóm truyền thống, nhưng vẫn có những khác biệt nhỏ.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s43": [
+   {
+    "take": "take1",
+    "asr": "Tiếng gầm của cọp không giống tiếng gầm rống của sư tử, mà giống như một chuỗi những tiếng gầm ngừ trong cổ họng.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Tiếng rầm của cọp không giống tiếng rầm róng của sư tử mà giống như một chuỗi những tiếng rầm gừ trong cổ họng",
+    "err": 4,
+    "err_toneless": 3,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Tiếng gầm của cọp không giống tiếng gầm rống của sư tử Mà giống như một chuỗi những tiếng gầm gừ trong cổ họng",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s44": [
+   {
+    "take": "take1",
+    "asr": "Các nghiên cứu thế kỷ 20 đã chứng minh rằng có hai nhóm biến dị di truyền, lặn và trộn.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Các nghiên cứu thế kỷ 20 đã chứng minh rằng có hai nhóm biến dị di truyền lạnh và trội.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Các nghiên cứu thế kỷ 20 đã chứng minh rằng có 2 nhóm biến dị y truyền lật và trội.",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": true
+   }
+  ],
+  "s45": [
+   {
+    "take": "take1",
+    "asr": "Nhiều món bánh nướng của Đức còn có hạnh nhân, quả sỉ và các loại hạt khác Bánh càng ngon hơn khi ăn kèm một tách cà phê đậm đà",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Nhiều món bánh nướng của Đức còn có hạnh nhân, quả phỉ và các loại hạt khác Bánh càng ngon hơn khi ăn kèm một tách cà phê đậm đà",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Nhiều món bánh nướng của Đức còn có hạnh nhân, quả phỉ và các loại hạt khác Bánh càng ngon hơn khi ăn kèm một tách cà phê đậm đà",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s46": [
+   {
+    "take": "take1",
+    "asr": "Mặt khác, băng và tuyết là hiện tượng bình thường ở nhiều nước và quanh năm giao thông gần như không bị gián đoạn.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Mặt khác, băng và tuyết là hiện tượng bình thường ở nhiều nước và quanh năm giao thông gần như không bị gián đoạn.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Mặt khác, băng và tuyết là hiện tượng bình thường ở nhiều nước và quanh năm giao thông gần như không bị gián đoạn.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s47": [
+   {
+    "take": "take1",
+    "asr": "Thường bạn luôn nghe tiếng của các du khách và người bán hàng rong. Câu chuyện về âm thanh và ánh sáng giống như một quyển sách chuyện.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Thường bạn luôn nghe tiếng của các du khách và người bán hàng rong. Câu chuyện về âm thanh và ánh sáng giống như một quyển sách chuyện.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Thường bạn luôn nghe tiếng của các du khách và người bán hàng rong, câu chuyện về âm thanh và ánh sáng giống như một quyển sách chuyện.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   }
+  ],
+  "s48": [
+   {
+    "take": "take1",
+    "asr": "Tuy nhiên, điều đó không đúng. Mặc dù có thứ gì đó được viết ở mặt sau của tài liệu, nhưng đó không phải là bản đồ kho báu.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Tuy nhiên, điều đó không đúng. Mặc dù có thứ gì đó được viết ở mặt sau của tài liệu, nhưng đó không phải là bản đồ kho báu.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Tuy nhiên, điều đó không đúng. Mặc dù có thứ gì đó được viết ở mặt sâu của tài liệu, nhưng đó không phải là bản đồ kho báu.",
+    "err": 1,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s49": [
+   {
+    "take": "take1",
+    "asr": "Những cặp đôi này đã quyết định lên kế hoạch nhận con nuôi",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Những cặp đôi này đã quyết định lên kế hoạch nhận con nuôi.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Những cặp đôi này đã quyết định lên kế hoạch nhận con nuôi.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s50": [
+   {
+    "take": "take1",
+    "asr": "Casablanca là một trong những nơi ít thú vị nhất để mua sắm trên khắp Maroc.",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Casablanca là một trong những nơi ít thú vị nhất để mua sắm trên khắp Maroc.",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Casablanca là một trong những nơi ít thú vị nhất để mua sắm trên khắp Maroc.",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": true
+   }
+  ],
+  "s51": [
+   {
+    "take": "take1",
+    "asr": "Các nhà côn trùng học sử dụng thuật ngữ bỏ với nghĩa chính thức để đặt cho nhóm côn trùng này.",
+    "err": 1,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Các nhà côn trùng học sử dụng thuật ngữ bỏ với nghĩa chính thức để đặt cho nhóm côn trùng này.",
+    "err": 1,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Các nhà côn trùng học sử dụng thuật ngữ bọ với nghĩa chính thức để đặt cho nhóm côn trùng này.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s52": [
+   {
+    "take": "take1",
+    "asr": "Sự kỷ lực trong phòng thủ, khả năng xử lý bóng và tính đồng đội tuyệt vời khiến họ khác biệt và rõ ràng đây là đội hình chiến thắng.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Sự kỹ lực trong phòng thủ, khả năng xử lý bóng và tính đồng đội tuyệt vời khiến họ khác biệt và rõ ràng đây là đội hình chiến thắng.",
+    "err": 2,
+    "err_toneless": 1,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Sự kỷ luật trong phòng thủ, khả năng xử lý bóng và tính đồng đội tuyệt vời khiến họ khác biệt và rõ ràng đây là đội hình chiến thắng.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s53": [
+   {
+    "take": "take1",
+    "asr": "Bệnh đa sơ tướng ảnh hưởng hệ thần kinh trung ương được tạo thành từ bộ não, tủy sóng và dây thần kinh thủy giác.",
+    "err": 4,
+    "err_toneless": 3,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Bệnh đa sơ cứng ảnh hưởng hệ thần kinh trung ương được tạo thành từ bộ não, tủy sóng và dây thần kinh thị giác",
+    "err": 2,
+    "err_toneless": 1,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Bệnh đa sơ cứng ảnh hưởng hệ thần kinh trung ương được tạo thành từ bộ não, kỹ sóng mà dây thần kinh thị giác.",
+    "err": 4,
+    "err_toneless": 3,
+    "first_ok": true
+   }
+  ],
+  "s54": [
+   {
+    "take": "take1",
+    "asr": "Ông gọi những tin đồn này là cuộc tán gẫu về chính trị và sự điên rồ.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Ông gọi những tin đồn này là cuộc tan gẫu về chính trị và sự điên rồ.",
+    "err": 1,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Ông gọi những tin đồ này là cuộc tán gẫu về chính trị và sự điên rồ.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   }
+  ],
+  "s55": [
+   {
+    "take": "take1",
+    "asr": "Độ phê hát được chỉ thị bằng số lượng iron hydro hát trong phê hát trong hóa chất thí nghiệm",
+    "err": 6,
+    "err_toneless": 6,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Độ pH được chỉ thị bằng số lượng ion hydro Hát trong pH trong hóa chất thí nghiệm",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Độ pH được chỉ thị bằng số lượng ion hydro, H trong pH, trong hóa chất thí nghiệm.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s56": [
+   {
+    "take": "take1",
+    "asr": "Các cầu thủ đập bóng vị trí giữa Sachin Tendulkar và Rahul Ravid đã chơi tốt và là cặp đối tác ở đường chạy 100.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Các cầu thủ đập bóng vị trí giữa Sachin Tendulkar và Rahul Dravid đã chơi tốt và là cấp đối tác ở đường chạy 100.",
+    "err": 1,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Các cầu thủ đập bóng vị trí giữa Sachin Tendulkar và Rahul Ravid đã chơi tốt và là cặp đối tác ở đường chạy 100.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   }
+  ],
+  "s57": [
+   {
+    "take": "take1",
+    "asr": "Khốn nổi, rất khó để nghiên cứu lưu lượng giao thông vì không thể đoán chắc chắn 100% hành vi của người lái xe.",
+    "err": 1,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Gốm nổi, rất khó để nghiên cứu lưu lượng giao thông vì không thể đoán chắc chắn 100% hành vi của người lái xe.",
+    "err": 2,
+    "err_toneless": 1,
+    "first_ok": false
+   },
+   {
+    "take": "take3",
+    "asr": "Khốn ngỗi, rất khó để nghiên cứu lưu lượng giao thông vì không thể đoán chắc chắn 100% hành vi của người lái xe.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   }
+  ],
+  "s58": [
+   {
+    "take": "take1",
+    "asr": "Hiện nhiên, nếu bạn biết một ngôn ngữ La Mã, bạn sẽ dễ dàng học tiếng Bồ Đào nha.",
+    "err": 1,
+    "err_toneless": 0,
+    "first_ok": false
+   },
+   {
+    "take": "take2",
+    "asr": "Hiện nhiên, nếu bạn biết một ngôn ngữ La Mã, bạn sẽ dễ dàng học tiếng Bồ Đào nha",
+    "err": 1,
+    "err_toneless": 0,
+    "first_ok": false
+   },
+   {
+    "take": "take3",
+    "asr": "Hiện nhiên, nếu bạn biết một ngôn ngữ la mã, bạn sẽ dễ dàng học tiếng bồ đào nhé.",
+    "err": 2,
+    "err_toneless": 1,
+    "first_ok": false
+   }
+  ],
+  "s59": [
+   {
+    "take": "take1",
+    "asr": "Để được ngắm nhìn Hồng Kông từ góc độ đẹp nhất, hãy rời hòn đảo và đến thẳng bờ sông Cao Luân đối diện.",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Để được ngắm nhìn Hồng Kông từ góc độ đẹp nhất, hãy rời hòn đảo và đến thẳng bờ sông Cây Luân đối diện.",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Để được ngắm nhìn Hồng Kông từ góc độ đẹp nhất, hãy rời hòn đảo và đến phẳng bờ sông Co Luong đối diện.",
+    "err": 3,
+    "err_toneless": 3,
+    "first_ok": true
+   }
+  ],
+  "s60": [
+   {
+    "take": "take1",
+    "asr": "Tuy nhiên, loài chim vẫn có rất nhiều điểm giống với khủng long.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take2",
+    "asr": "Tuy nhiên, loài chim vẫn có rất nhiều điểm giống với khủng long.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   },
+   {
+    "take": "take3",
+    "asr": "Tuy nhiên loài chim vẫn có rất nhiều điểm giống với khủng long",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ]
+ }
+}

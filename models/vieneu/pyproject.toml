@@ -1,0 +1,10 @@
+[project]
+name = "bench-vieneu"
+version = "0"
+requires-python = ">=3.12"
+dependencies = ["vieneu==3.9.0", "soundfile"]
+
+[tool.uv]
+package = false
+# vieneu 3.9.0 calls Tokenizer.encode, which tokenizers 1.0 removed
+constraint-dependencies = ["tokenizers<1"]

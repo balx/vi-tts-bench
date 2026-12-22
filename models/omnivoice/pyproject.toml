@@ -1,0 +1,8 @@
+[project]
+name = "bench-omnivoice"
+version = "0"
+requires-python = "==3.12.*"
+dependencies = ["omnivoice==0.2.1", "soundfile"]
+
+[tool.uv]
+package = false

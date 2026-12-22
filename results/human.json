@@ -1,0 +1,556 @@
+{
+ "wer_95": [
+  0.0532,
+  0.0916
+ ],
+ "model": "human",
+ "takes": 1,
+ "sentences": 60,
+ "words": 1396,
+ "wer": 0.0716,
+ "wer_toneless": 0.0595,
+ "first_word_miss": 0.1333,
+ "wer_best_of_takes": 0.0716,
+ "sentences_detail": {
+  "s01": [
+   {
+    "take": "take1",
+    "asr": "Chủ nghĩa lạng mạng có một yếu tố lớn về quyết định văn hóa được rút ra từ những tác giả như Jotty, Fitty và Sorel.",
+    "err": 5,
+    "err_toneless": 4,
+    "first_ok": true
+   }
+  ],
+  "s02": [
+   {
+    "take": "take1",
+    "asr": "Ông ấy đã không đưa ra công số cắt giảm mà nói rằng việc đó sẽ được thực hiện dựa vào kết quả của nền kinh tế Trung Quốc.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   }
+  ],
+  "s03": [
+   {
+    "take": "take1",
+    "asr": "Mỗi danh từ kế bên từ si dành cho bạn luôn bắt đầu bằng một chữ viết hoa ngay cả khi ở giữa câu",
+    "err": 2,
+    "err_toneless": 1,
+    "first_ok": false
+   }
+  ],
+  "s04": [
+   {
+    "take": "take1",
+    "asr": "Cũng như tất cả mọi công viên quốc gia của Nam Phi hoạt động bảo tồn diễn ra hàng ngày và phải mua vé vào cửa công viên.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s05": [
+   {
+    "take": "take1",
+    "asr": "Aramid đã hủy các buổi trình diễn còn lại trong chiến lưu diễn của họ.",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": false
+   }
+  ],
+  "s06": [
+   {
+    "take": "take1",
+    "asr": "Sự phân tách và tái kết hợp diễn ra qua lại giữa hai nhóm qua mỗi thế hệ.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s07": [
+   {
+    "take": "take1",
+    "asr": "Maitreya đã tiến hệ trong hội đồng bầu cử lâm thợ Govici, Eletoga, Koki, CJP với gồm 9 thành viên vào ngày hôm qua.",
+    "err": 9,
+    "err_toneless": 9,
+    "first_ok": false
+   }
+  ],
+  "s08": [
+   {
+    "take": "take1",
+    "asr": "Sư tử là loài mèo có tính xã hội nhất. Chúng sống theo những nhóm lớn gọi là bầy.",
+    "err": 1,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s09": [
+   {
+    "take": "take1",
+    "asr": "Nó cũng tấn công mọi thứ trong nước, ngay cả khủng long khổng lồ như T-Rex cũng không phải là đối thủ với nó.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s10": [
+   {
+    "take": "take1",
+    "asr": "Nằm trên đỉnh của một trong những ngọn núi ở phía bắc Mekka, hang động này hoàn toàn cách biệt với phần còn lại của thế giới.",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": true
+   }
+  ],
+  "s11": [
+   {
+    "take": "take1",
+    "asr": "Thực vật tạo ra thức ăn của chúng từ mặt trời bằng cách quan hợp, chúng cũng mang lại bóng găm.",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": true
+   }
+  ],
+  "s12": [
+   {
+    "take": "take1",
+    "asr": "Phát hiện này cũng mang đến một cái nhìn sâu sắc cho sự tiến hóa đối với lông vũ của các loài chim",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s13": [
+   {
+    "take": "take1",
+    "asr": "Có thể có nhiều lưu vực ảnh hưởng trên sườn cái cận bởi vì tầng bỏ mỏng hơn, dung nham dễ trồi lên khỏi bề mặt hơn",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": true
+   }
+  ],
+  "s14": [
+   {
+    "take": "take1",
+    "asr": "Thương lông là loài ăn thịt đỉnh cao trong thời kỳ tồn tại của nó vì thế nó không sợ gì cả ngoại trừ những con thương lông khác",
+    "err": 2,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s15": [
+   {
+    "take": "take1",
+    "asr": "Tương tự như mặt trăng tác động lực hấp dẫn lên trái đất và gây ra thủy triều, giải ngân nhà cũng tác động lực lên thiên hà, nhân mẽ.",
+    "err": 3,
+    "err_toneless": 3,
+    "first_ok": true
+   }
+  ],
+  "s16": [
+   {
+    "take": "take1",
+    "asr": "Số người có mặt quá lớn nên việc mọi người tới được nơi tổ chức lễ tang tại quảng trường Thánh Peter là không thể",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s17": [
+   {
+    "take": "take1",
+    "asr": "Một số nguyên tử có hạt nhân không ổn định đồng nghĩa với việc chúng có kinh hướng vỡ ra với ích hoặc không ảnh hưởng.",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": true
+   }
+  ],
+  "s18": [
+   {
+    "take": "take1",
+    "asr": "Đừng phá hoại cảnh quang bằng cách viết, vẽ, khắc tranh phun sơn lên tường.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   }
+  ],
+  "s19": [
+   {
+    "take": "take1",
+    "asr": "Trầm tích này là cần thiết để tạo ra các bãi cát và bãi biển đóng vai trò như môi trường sống của loài hoang dã.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s20": [
+   {
+    "take": "take1",
+    "asr": "Mạng Internet kết hợp những yếu cố của cả giao tiếp cộng đồng và giao tiếp cá nhân",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   }
+  ],
+  "s21": [
+   {
+    "take": "take1",
+    "asr": "Bơm phân hạch hoạt động dựa trên nguyên tắc dùng năng lượng để kết hợp nhân nguyên tử với nhiều lột tông vàng nơi trong",
+    "err": 6,
+    "err_toneless": 5,
+    "first_ok": false
+   }
+  ],
+  "s22": [
+   {
+    "take": "take1",
+    "asr": "Tuy nhiên về khía cạnh này thì khu vực Schengen vận hành gần như một quốc gia duy nhất",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s23": [
+   {
+    "take": "take1",
+    "asr": "Người ta có thể không lần trước được gần sự kiên nhẫn và thấu hiểu, cũng rất cần thiết cho việc hồi hương.",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": true
+   }
+  ],
+  "s24": [
+   {
+    "take": "take1",
+    "asr": "Mối tương quan giữa bệnh lý não và cung cách ứng xử hỗ trợ cho các nhà khoa học trong quá trình nghiên cứu của họ",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s25": [
+   {
+    "take": "take1",
+    "asr": "Đảng cầm quyền Tổ chức Nhân dân Tây Nam Phi cũng giữ được thế đa số trong các cuộc bầu cử nghị viện",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   }
+  ],
+  "s26": [
+   {
+    "take": "take1",
+    "asr": "Các chỉ trích tự do của nỗ lực tái thiết tập trung vào việc cao các hợp đồng tái thiết cho những người có thông tin nội bộ của Washington.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   }
+  ],
+  "s27": [
+   {
+    "take": "take1",
+    "asr": "Ông được Phó Thủ tướng Singapore Wong Kan-sheng tiếp đón và thảo luận về các vấn đề thương mại và khủng bố đối với Thủ tướng Singapore Lý Hiển Long.",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": true
+   }
+  ],
+  "s28": [
+   {
+    "take": "take1",
+    "asr": "Nếu bạn đã xem bộ phim Kho báo quốc gia, bạn có thể nghĩ bản đồ kho báo được viết trên mặt sau của bản tuyên ngôn độc lập.",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": true
+   }
+  ],
+  "s29": [
+   {
+    "take": "take1",
+    "asr": "Dòng xoáy là dòng nước chảy, ngược lại từ những con sóng xô vào bãi biển, thông thường là ở dải đá ngầm hay nơi tương tự.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s30": [
+   {
+    "take": "take1",
+    "asr": "Gian Carlo Frisichella đã kiểm soát chiếc xe của mình và kết thúc cuộc đua rất sớm sau khi bắt đầu.",
+    "err": 4,
+    "err_toneless": 4,
+    "first_ok": false
+   }
+  ],
+  "s31": [
+   {
+    "take": "take1",
+    "asr": "Văn phòng của thống đốc cho biết 19 người trong số những người bị thương là sĩ quan cảnh sát",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s32": [
+   {
+    "take": "take1",
+    "asr": "Đầu tiên, hầu hết người cởi ngựa mang ổng có gót cao và đế chơn khá hẹp.",
+    "err": 3,
+    "err_toneless": 3,
+    "first_ok": true
+   }
+  ],
+  "s33": [
+   {
+    "take": "take1",
+    "asr": "Cây cối tạo ra khí oxy mà con người thích thở và chúng tiếp nhận khí carbonic con người thải ra, đó là việc thở ra",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": true
+   }
+  ],
+  "s34": [
+   {
+    "take": "take1",
+    "asr": "Người ta chỉ có thể tự hỏi gọi đây Bàn phím sẽ có số phận như thế nào khi một thứ gì đó mới hình xuất hiện",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": true
+   }
+  ],
+  "s35": [
+   {
+    "take": "take1",
+    "asr": "Vì vậy, ngay từ những ngày mới ra đời, Búc Trì đã trở thành người bạn tốt của nhiều người",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": true
+   }
+  ],
+  "s36": [
+   {
+    "take": "take1",
+    "asr": "Cụ thể, người ta cho rằng một người có thể phát hiện ai đó đang nói dối Bằng việc giải nghĩa chính xác từng biểu hiện rất nhỏ",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s37": [
+   {
+    "take": "take1",
+    "asr": "Văn hóa và bộ lạc cổ xưa đã bắt đầu giữ những con vật này để dễ lấy sữa, tóc, thịt và da",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s38": [
+   {
+    "take": "take1",
+    "asr": "Cà ghi là món ăn làm từ thỏa mộc và gia vị cùng với thịt hoặc rau củ.",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": true
+   }
+  ],
+  "s39": [
+   {
+    "take": "take1",
+    "asr": "Khu vực này tiếp giáp với Saihi về phía Bắc và giáp Đại Tây Dương về phía Nam và phía Tây.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   }
+  ],
+  "s40": [
+   {
+    "take": "take1",
+    "asr": "Thủ đô của Moldova là Chisinau, ngôn ngữ địa phương là tiếng Romania, nhưng tiếng Nga cũng được sử dụng rộng rãi.",
+    "err": 1,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s41": [
+   {
+    "take": "take1",
+    "asr": "Sau khi chiến sự nấu ga, nước Anh đã chuyển khai phong tỏa ngay Hải quân Đức.",
+    "err": 3,
+    "err_toneless": 3,
+    "first_ok": true
+   }
+  ],
+  "s42": [
+   {
+    "take": "take1",
+    "asr": "Đội nhóm làm việc từ xa phải đáp ứng tiêu chuẩn chất lượng như đội nhóm truyền thống, nhưng vẫn có những khác biệt nhỏ.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s43": [
+   {
+    "take": "take1",
+    "asr": "Tiếng gàm cổ cạp không giống tiếng gàm góng của sư tử, mà giống như một chuỗi những tiếng gàm gừ trong cổ hồng.",
+    "err": 7,
+    "err_toneless": 3,
+    "first_ok": true
+   }
+  ],
+  "s44": [
+   {
+    "take": "take1",
+    "asr": "Các nghiên cứu thế kỷ 20 đã chứng minh rằng có hai nhóm biến dị di truyền, lặn và chọi.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   }
+  ],
+  "s45": [
+   {
+    "take": "take1",
+    "asr": "Nhiều món bánh nướng của Đức còn có hạnh nhân, quả phỉ và các loại hạt khác. Bánh càng ngon hơn khi ăn kèm một tách cà phê đậm đà.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s46": [
+   {
+    "take": "take1",
+    "asr": "Mặt khác, băng và tuyết là hiện tượng bình thường ở nhiều nước, và quanh năm, giao thông gần như không bị gián đoạn.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s47": [
+   {
+    "take": "take1",
+    "asr": "Thường bạn luôn nghe tiếng của các du khách và người bán hàng rong Câu chuyện về âm thanh và ánh sáng giống như một quyển sách truyện",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s48": [
+   {
+    "take": "take1",
+    "asr": "Tuy nhiên điều đó không đúng Mặc dù có thứ gì đó được viết Ở mặt sau của tài liệu Nhưng đó không phải là bản đồ khó báo",
+    "err": 2,
+    "err_toneless": 1,
+    "first_ok": true
+   }
+  ],
+  "s49": [
+   {
+    "take": "take1",
+    "asr": "Những cặp đôi này đã quyết định lên kế hoạch nhận con nuôi",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s50": [
+   {
+    "take": "take1",
+    "asr": "Casalanca là một trong những nơi ít thú vị nhất để mua sắm trên khắp Maroc.",
+    "err": 3,
+    "err_toneless": 3,
+    "first_ok": false
+   }
+  ],
+  "s51": [
+   {
+    "take": "take1",
+    "asr": "Các nhà công trùng học sử dụng thuật ngữ bò với nghĩa chính thức để đặt cho nhóm công trùng này.",
+    "err": 3,
+    "err_toneless": 2,
+    "first_ok": true
+   }
+  ],
+  "s52": [
+   {
+    "take": "take1",
+    "asr": "Sự kỹ lực trong phòng thủ, khả năng xử lý bóng và tính đồng đội tuyệt vời khiến họ khác biệt Và gõ gàng đây là đội hình chiến thắng",
+    "err": 4,
+    "err_toneless": 3,
+    "first_ok": true
+   }
+  ],
+  "s53": [
+   {
+    "take": "take1",
+    "asr": "Bệnh đa sơ cứng ảnh hưởng hệ thần kinh trung ương được tạo thành từ bộ não tủy sóng và dây thần kinh thị giác",
+    "err": 2,
+    "err_toneless": 1,
+    "first_ok": true
+   }
+  ],
+  "s54": [
+   {
+    "take": "take1",
+    "asr": "Em gọi những tin đồn này là cột tán gẫu về chính trị và sự điên rồ.",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": false
+   }
+  ],
+  "s55": [
+   {
+    "take": "take1",
+    "asr": "Độ pH được chỉ thị bằng số lượng ion hydro H trong pH trong hóa chất thí nghiệm.",
+    "err": 0,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s56": [
+   {
+    "take": "take1",
+    "asr": "Các cầu thủ đập bóng vị trí giữa Sachin Tendulkar và Rahul David đã chơi tốt và là cặp đối tác ở đường chạy 100.",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   }
+  ],
+  "s57": [
+   {
+    "take": "take1",
+    "asr": "Khốn nổi, rất khó để nghiên cứu lưu lượng giao thông vì không thể đoán chắc chắn 100% hành vi của người lái xe",
+    "err": 1,
+    "err_toneless": 0,
+    "first_ok": true
+   }
+  ],
+  "s58": [
+   {
+    "take": "take1",
+    "asr": "Hiện nhiên, nếu bạn biết một ngôn ngữ La Mã, bạn sẽ dễ dàng học tiếng Bồ Đồ Nha.",
+    "err": 2,
+    "err_toneless": 1,
+    "first_ok": false
+   }
+  ],
+  "s59": [
+   {
+    "take": "take1",
+    "asr": "Để được ngắm nhìn Hồng Kông từ góc đầu đẹp nhất, hãy rời hòn đảo và đến thẳng bờ sông Cologne đối diện.",
+    "err": 2,
+    "err_toneless": 2,
+    "first_ok": true
+   }
+  ],
+  "s60": [
+   {
+    "take": "take1",
+    "asr": "Tuy nhiên lò chim vẫn có rất nhiều điểm giống với khủng long",
+    "err": 1,
+    "err_toneless": 1,
+    "first_ok": true
+   }
+  ]
+ }
+}

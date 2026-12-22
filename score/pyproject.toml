@@ -1,0 +1,13 @@
+[project]
+name = "bench-score"
+version = "0"
+requires-python = "==3.12.*"
+dependencies = [
+    "faster-whisper==1.2.1",
+    "num2words>=0.5.14",
+    "soundfile",
+    "soxr",
+]
+
+[tool.uv]
+package = false

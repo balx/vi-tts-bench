@@ -1,0 +1,37 @@
+{
+ "human": {
+  "name": "Human recording (FLEURS)",
+  "url": "https://huggingface.co/datasets/google/fleurs",
+  "license": "CC-BY-4.0"
+ },
+ "g-omnivoice": {
+  "name": "G-OmniVoice",
+  "url": "https://huggingface.co/g-group-ai-lab/g-omnivoice",
+  "license": "Apache-2.0",
+  "run": "uv run --project models/omnivoice models/omnivoice/gen.py runs/g-omnivoice --repo g-group-ai-lab/g-omnivoice"
+ },
+ "khanhtts-omnivoice": {
+  "name": "KhanhTTS-OmniVoice",
+  "url": "https://huggingface.co/kjanh/KhanhTTS-OmniVoice",
+  "license": "Apache-2.0",
+  "run": "uv run --project models/omnivoice models/omnivoice/gen.py runs/khanhtts-omnivoice --repo kjanh/KhanhTTS-OmniVoice"
+ },
+ "omnivoice": {
+  "name": "OmniVoice (base, multilingual)",
+  "url": "https://huggingface.co/k2-fsa/OmniVoice",
+  "license": "Apache-2.0",
+  "run": "uv run --project models/omnivoice models/omnivoice/gen.py runs/omnivoice --repo k2-fsa/OmniVoice"
+ },
+ "vieneu-v3-turbo": {
+  "name": "VieNeu-TTS v3 Turbo",
+  "url": "https://github.com/pnnbao97/VieNeu-TTS",
+  "license": "Apache-2.0",
+  "run": "uv run --project models/vieneu models/vieneu/gen.py runs/vieneu-v3-turbo"
+ },
+ "qwen3-tts-vi": {
+  "name": "Qwen3-TTS 1.7B Vietnamese (beyoru)",
+  "url": "https://huggingface.co/beyoru/Qwen3-TTS-12Hz-1.7B-Vi",
+  "license": "Apache-2.0",
+  "run": "uv run --project models/qwen-vi models/qwen-vi/gen.py runs/qwen3-tts-vi"
+ }
+}
