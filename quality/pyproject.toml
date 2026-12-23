@@ -1,0 +1,8 @@
+[project]
+name = "bench-quality"
+version = "0"
+requires-python = "==3.12.*"
+dependencies = ["utmosv2 @ git+https://github.com/sarulab-speech/UTMOSv2.git", "transformers<5", "torch", "soundfile", "soxr"]
+
+[tool.uv]
+package = false

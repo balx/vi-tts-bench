@@ -1,4 +1,7 @@
 {
+ "utmos": 2.52,
+ "similarity": null,
+ "cpu_rtf": null,
  "wer_95": [
   0.0532,
   0.0916

@@ -25,6 +25,9 @@ Vietnamese has six tones written as diacritics. A model that says *ma* where the
 | First word missed | Share of sentences whose first word was dropped or wrong, a common failure of voice-cloning models. |
 | 95% interval | Range of the WER when the 60 sentences are resampled (bootstrap, 2,000 rounds). Models whose intervals overlap are not clearly different. |
 | WER, best of takes | Picking each sentence's best take: what you get if you generate several takes and keep the best one. |
+| Naturalness | Mean [UTMOSv2](https://github.com/sarulab-speech/UTMOSv2) score (predicted listener rating, 1-5) over every clip. UTMOSv2 was trained on English listening tests, so read it as a rough signal for Vietnamese. |
+| Voice similarity | Mean cosine between WavLM-SV speaker embeddings ([microsoft/wavlm-base-plus-sv](https://huggingface.co/microsoft/wavlm-base-plus-sv)) of each clip and the reference it cloned. Only for cloned voices. The scale is compressed: 0.97 against 0.90 is a large gap. |
+| CPU RTF | Seconds of CPU time per second of audio, on sentences s03-s12 (s01 and s02 warm up each voice), with `--cpu` on an Apple M5 Pro (18 cores). Below 1 is faster than real time. Qwen3-TTS runs through MLX, which is built for the Apple GPU, so its CPU figure is far from its GPU speed. |
 
 ## Run it
 
@@ -33,6 +36,8 @@ Needs [uv](https://docs.astral.sh/uv/) and Python (or `nix develop`). Each model
 ```sh
 python3 data/make.py                      # test set, reference voices, human recordings (streams FLEURS)
 uv run --project models/omnivoice models/omnivoice/gen.py runs/g-omnivoice --repo g-group-ai-lab/g-omnivoice
+uv run --project quality quality/quality.py runs/g-omnivoice          # naturalness and voice similarity (optional)
+sh score/speed.sh                                                      # CPU speed of every model in models.json (optional)
 uv run --project score score/score.py runs/human runs/g-omnivoice      # writes results/*.json and RESULTS.md
 ```
 
