@@ -2,36 +2,70 @@
  "human": {
   "name": "Human recording (FLEURS)",
   "url": "https://huggingface.co/datasets/google/fleurs",
-  "license": "CC-BY-4.0"
+  "license": "CC-BY-4.0",
+  "voice": "recorded"
  },
  "g-omnivoice": {
   "name": "G-OmniVoice",
   "url": "https://huggingface.co/g-group-ai-lab/g-omnivoice",
   "license": "Apache-2.0",
-  "run": "uv run --project models/omnivoice models/omnivoice/gen.py runs/g-omnivoice --repo g-group-ai-lab/g-omnivoice"
+  "run": "uv run --project models/omnivoice models/omnivoice/gen.py runs/g-omnivoice --repo g-group-ai-lab/g-omnivoice",
+  "voice": "cloned"
  },
  "khanhtts-omnivoice": {
   "name": "KhanhTTS-OmniVoice",
   "url": "https://huggingface.co/kjanh/KhanhTTS-OmniVoice",
   "license": "Apache-2.0",
-  "run": "uv run --project models/omnivoice models/omnivoice/gen.py runs/khanhtts-omnivoice --repo kjanh/KhanhTTS-OmniVoice"
+  "run": "uv run --project models/omnivoice models/omnivoice/gen.py runs/khanhtts-omnivoice --repo kjanh/KhanhTTS-OmniVoice",
+  "voice": "cloned"
  },
  "omnivoice": {
   "name": "OmniVoice (base, multilingual)",
   "url": "https://huggingface.co/k2-fsa/OmniVoice",
   "license": "Apache-2.0",
-  "run": "uv run --project models/omnivoice models/omnivoice/gen.py runs/omnivoice --repo k2-fsa/OmniVoice"
+  "run": "uv run --project models/omnivoice models/omnivoice/gen.py runs/omnivoice --repo k2-fsa/OmniVoice",
+  "voice": "cloned"
  },
  "vieneu-v3-turbo": {
   "name": "VieNeu-TTS v3 Turbo",
   "url": "https://github.com/pnnbao97/VieNeu-TTS",
   "license": "Apache-2.0",
-  "run": "uv run --project models/vieneu models/vieneu/gen.py runs/vieneu-v3-turbo"
+  "run": "uv run --project models/vieneu models/vieneu/gen.py runs/vieneu-v3-turbo",
+  "voice": "cloned"
  },
  "qwen3-tts-vi": {
   "name": "Qwen3-TTS 1.7B Vietnamese (beyoru)",
   "url": "https://huggingface.co/beyoru/Qwen3-TTS-12Hz-1.7B-Vi",
   "license": "Apache-2.0",
-  "run": "uv run --project models/qwen-vi models/qwen-vi/gen.py runs/qwen3-tts-vi"
+  "run": "uv run --project models/qwen-vi models/qwen-vi/gen.py runs/qwen3-tts-vi",
+  "voice": "cloned"
+ },
+ "vieneu-v3-nano": {
+  "name": "VieNeu-TTS v3 Nano",
+  "url": "https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Nano",
+  "license": "Apache-2.0",
+  "voice": "cloned",
+  "run": "uv run --project models/vieneu models/vieneu/gen.py runs/vieneu-v3-nano --mode v3nano"
+ },
+ "zerotts": {
+  "name": "ZeroTTS",
+  "url": "https://huggingface.co/zeroweight-ai/ZeroTTS",
+  "license": "MIT",
+  "voice": "preset",
+  "run": "uv run --project models/zerotts models/zerotts/gen.py runs/zerotts"
+ },
+ "korvatts": {
+  "name": "KorvaTTS",
+  "url": "https://huggingface.co/dogenthq/KorvaTTS",
+  "license": "Apache-2.0",
+  "voice": "preset",
+  "run": "uv run --project models/korvatts models/korvatts/gen.py runs/korvatts"
+ },
+ "bambu-breeze": {
+  "name": "Bambu Breeze",
+  "url": "https://huggingface.co/Achilles822/bambu-breeze",
+  "license": "Apache-2.0",
+  "voice": "preset",
+  "run": "uv run --project models/bambu models/bambu/gen.py runs/bambu-breeze --takes 1"
  }
 }

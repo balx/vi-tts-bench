@@ -1,0 +1,8 @@
+[project]
+name = "bench-korvatts"
+version = "0"
+requires-python = ">=3.12"
+dependencies = ["korvatts", "soundfile"]
+
+[tool.uv]
+package = false

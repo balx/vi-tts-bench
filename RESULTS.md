@@ -4,11 +4,15 @@
 
 60 sentences from the FLEURS Vietnamese test split, scored by Whisper large-v3. Lower is better.
 
-| Model | WER | 95% interval | WER, tones ignored | First word missed | WER, best of takes | Takes | License |
-|---|---|---|---|---|---|---|---|
-| [G-OmniVoice](https://huggingface.co/g-group-ai-lab/g-omnivoice) | 1.9% | 1.2%-2.5% | 1.6% | 3.3% | 1.3% | 3 | Apache-2.0 |
-| [KhanhTTS-OmniVoice](https://huggingface.co/kjanh/KhanhTTS-OmniVoice) | 1.9% | 1.3%-2.5% | 1.5% | 2.2% | 1.1% | 3 | Apache-2.0 |
-| [Qwen3-TTS 1.7B Vietnamese (beyoru)](https://huggingface.co/beyoru/Qwen3-TTS-12Hz-1.7B-Vi) | 2.3% | 1.7%-3.1% | 2.0% | 2.2% | 1.8% | 3 | Apache-2.0 |
-| [OmniVoice (base, multilingual)](https://huggingface.co/k2-fsa/OmniVoice) | 2.5% | 1.7%-3.4% | 2.2% | 2.8% | 1.9% | 3 | Apache-2.0 |
-| [VieNeu-TTS v3 Turbo](https://github.com/pnnbao97/VieNeu-TTS) | 3.7% | 2.8%-4.6% | 3.2% | 3.9% | 2.1% | 3 | Apache-2.0 |
-| [Human recording (FLEURS)](https://huggingface.co/datasets/google/fleurs) | 7.2% | 5.3%-9.2% | 5.9% | 13.3% | 7.2% | 1 | CC-BY-4.0 |
+| Model | Voice | WER | 95% interval | WER, tones ignored | First word missed | WER, best of takes | Takes | License |
+|---|---|---|---|---|---|---|---|---|
+| [G-OmniVoice](https://huggingface.co/g-group-ai-lab/g-omnivoice) | cloned | 1.9% | 1.2%-2.5% | 1.6% | 3.3% | 1.3% | 3 | Apache-2.0 |
+| [KhanhTTS-OmniVoice](https://huggingface.co/kjanh/KhanhTTS-OmniVoice) | cloned | 1.9% | 1.3%-2.5% | 1.5% | 2.2% | 1.1% | 3 | Apache-2.0 |
+| [Qwen3-TTS 1.7B Vietnamese (beyoru)](https://huggingface.co/beyoru/Qwen3-TTS-12Hz-1.7B-Vi) | cloned | 2.3% | 1.7%-3.1% | 2.0% | 2.2% | 1.8% | 3 | Apache-2.0 |
+| [Bambu Breeze](https://huggingface.co/Achilles822/bambu-breeze) | preset | 2.5% | 1.7%-3.4% | 2.1% | 1.7% | 2.5% | 1 | Apache-2.0 |
+| [OmniVoice (base, multilingual)](https://huggingface.co/k2-fsa/OmniVoice) | cloned | 2.5% | 1.7%-3.4% | 2.2% | 2.8% | 1.9% | 3 | Apache-2.0 |
+| [ZeroTTS](https://huggingface.co/zeroweight-ai/ZeroTTS) | preset | 3.2% | 2.5%-4.0% | 2.5% | 8.9% | 2.1% | 3 | MIT |
+| [VieNeu-TTS v3 Turbo](https://github.com/pnnbao97/VieNeu-TTS) | cloned | 3.7% | 2.8%-4.6% | 3.2% | 3.9% | 2.1% | 3 | Apache-2.0 |
+| [VieNeu-TTS v3 Nano](https://huggingface.co/pnnbao-ump/VieNeu-TTS-v3-Nano) | cloned | 4.2% | 3.3%-5.1% | 3.4% | 6.7% | 2.0% | 3 | Apache-2.0 |
+| [KorvaTTS](https://huggingface.co/dogenthq/KorvaTTS) | preset | 4.4% | 3.2%-5.6% | 4.2% | 2.8% | 1.9% | 3 | Apache-2.0 |
+| [Human recording (FLEURS)](https://huggingface.co/datasets/google/fleurs) | recorded | 7.2% | 5.3%-9.2% | 5.9% | 13.3% | 7.2% | 1 | CC-BY-4.0 |

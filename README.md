@@ -1,6 +1,6 @@
 # vi-tts-bench
 
-An open benchmark for Vietnamese text-to-speech. Each model reads the same 60 sentences in two cloned voices, and Whisper large-v3 checks every word, diacritics included.
+An open benchmark for Vietnamese text-to-speech. Each model reads the same 60 sentences in a female and a male voice, and Whisper large-v3 checks every word, diacritics included.
 
 **Results: [RESULTS.md](RESULTS.md)**
 
@@ -11,14 +11,15 @@ Vietnamese has six tones written as diacritics. A model that says *ma* where the
 ## How it works
 
 - **Sentences:** 60 sentences from the [FLEURS](https://huggingface.co/datasets/google/fleurs) Vietnamese test split (CC-BY 4.0), 1,396 words, picked at random (seed 0) among sentences without digits and up to 30 words. See [data/sentences.jsonl](data/sentences.jsonl).
-- **Voices:** every model clones the same two references from the FLEURS train split, one female and one male ([data/refs](data/refs)). Sentences alternate between them.
-- **Takes:** each model reads every sentence 3 times (seeds 1-3), because sampling-based TTS varies from take to take.
+- **Voices:** models that can clone a voice clone the same two references from the FLEURS train split, one female and one male ([data/refs](data/refs)). Models that only ship preset voices use one female and one male preset, named in their `gen.py`; the board marks them "preset". Sentences alternate between female and male.
+- **Takes:** each model reads every sentence 3 times (seeds 1-3), because sampling-based TTS varies from take to take. Deterministic models (Bambu Breeze) read it once.
 - **Human recordings:** FLEURS' own recordings of the 60 sentences, scored the same way. Every model scores better than them: synthetic speech is clean and reads the text exactly, while the FLEURS readers misread words and recorded in ordinary rooms. The row is a reminder that this benchmark measures how clearly each word comes across to Whisper, not how human the voice sounds.
 
 ## Metrics
 
 | Column | Meaning |
 |---|---|
+| Voice | cloned: the model cloned the FLEURS reference voices. preset: the model's own voices, which it was tuned on, so the comparison favours it slightly. |
 | WER | Word error rate against the text, after lowercasing and removing punctuation. Diacritics count: a wrong tone is a wrong word. Mean over takes. |
 | WER, tones ignored | The same with all diacritics removed (and đ read as d). The gap between the two columns is tone and vowel-mark errors. |
 | First word missed | Share of sentences whose first word was dropped or wrong, a common failure of voice-cloning models. |

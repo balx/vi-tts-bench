@@ -1,0 +1,10 @@
+[project]
+name = "bench-zerotts"
+version = "0"
+requires-python = ">=3.12"
+dependencies = ["zerotts", "soundfile"]
+
+[tool.uv]
+package = false
+# zerotts 0.1.5 calls Tokenizer.get_vocab, which tokenizers 1.0 removed
+constraint-dependencies = ["tokenizers<1"]

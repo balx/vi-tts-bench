@@ -1,0 +1,8 @@
+[project]
+name = "bench-bambu"
+version = "0"
+requires-python = ">=3.12"
+dependencies = ["onnxruntime", "numpy", "soundfile", "sea-g2p", "jieba", "num2words", "huggingface_hub"]
+
+[tool.uv]
+package = false
